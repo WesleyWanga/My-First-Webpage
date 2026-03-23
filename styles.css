@@ -1,3 +1,13 @@
+*{
+    font-family:'Courier New', Courier, monospace
+}
+body{
+    background-image: ;
+    /* filter: blur(8px); */
+    z-index: -1;
+    background-position:center;
+    background-repeat:no-repeat;
+}
 h2{ 
     color:brown;
 }
@@ -27,4 +37,13 @@ section{
     border: 3px solid grey;
     margin: 15px;
     padding: 15px;
+}
+main-heading{
+    color:blue;
+}
+second-heading{
+    color:yellow;
+}
+h2,p,a{
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
 }
